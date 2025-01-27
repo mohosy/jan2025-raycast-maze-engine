@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raycast Maze Engine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Raycast Maze Engine</h1>
+      <p>2.5D software renderer using DDA raycasting. Move with WASD, turn with arrow keys.</p>
+    </header>
+
+    <section class="stats">
+      <span id="fps">FPS: --</span>
+      <span id="pos">Pos: --</span>
+      <button id="newMaze" type="button">New Maze</button>
+    </section>
+
+    <section class="views">
+      <canvas id="view3d" width="920" height="520"></canvas>
+      <canvas id="minimap" width="260" height="260"></canvas>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
